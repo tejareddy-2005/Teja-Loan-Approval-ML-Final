@@ -114,7 +114,7 @@ st.markdown(f"""
     }}
 
     .form-card {{
-        background: white;
+        background: red;
         border-radius: 18px;
         padding: 28px 30px;
         box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
